@@ -1,0 +1,16 @@
+{
+  "build": "dgp2-364e85",
+  "stack": [
+    "php",
+    "python",
+    "go",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 713,
+  "mark": "page-dgp2-364e85"
+}
