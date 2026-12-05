@@ -1,0 +1,8 @@
+# dgp2-364e85
+target/
+.DS_Store
+*.egg-info/
+bin/
+*.pyc
+*.exe
+# page-dgp2-364e85
